@@ -1,1 +1,0 @@
-https://github.com/Noman033/cse327.wiki.git
